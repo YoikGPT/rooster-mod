@@ -1,0 +1,20 @@
+{
+	"geode": "4.0.1",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074"
+	},
+	"version": "v1.0.0",
+	"id": "yoikgpt.rooster-mod",
+	"name": "Rooster Mod",
+	"developer": "YoikGPT",
+	"description": "Soggy Mod, но с петухом!",
+	"resources": {
+		"sprites": [
+			"resources/rooster.png"
+		],
+		"files": [
+			"resources/rooster.mp3"
+		]
+	}
+}
