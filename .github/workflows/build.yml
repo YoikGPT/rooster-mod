@@ -3,6 +3,15 @@ on: [push, workflow_dispatch]
 
 jobs:
   build:
-    uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@v2
-    with:
-      platforms: win
+    name: Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the mod
+        uses: geode-sdk/build-geode-mod@main
+        id: build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RoosterMod
+          path: ${{ steps.build.outputs.build-output }}
+
