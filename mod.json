@@ -1,8 +1,8 @@
 {
-	"geode": "4.0.1",
+	"geode": "5.5.3",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074"
+		"win": "2.2081",
+		"android": "2.2081"
 	},
 	"version": "v1.0.0",
 	"id": "yoikgpt.rooster-mod",
